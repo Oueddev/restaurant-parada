@@ -519,5 +519,24 @@ document.querySelectorAll(".btn").forEach(function(b){b.addEventListener("mousem
 var bg=document.getElementById("burger");bg&&bg.addEventListener("click",function(){var open=document.body.classList.toggle("nav-open");bg.setAttribute("aria-expanded",open?"true":"false");});
 })();
 </script>
+<script>
+/* Correcteur automatique des erreurs d ecriture visibles */
+(function(){
+ var re1=/[ \u00a0]+([,.;:!?])/g, re2=/([,;:])(?=[^\s\d])/g, re3=/ {2,}/g;
+ function fix(node){
+  if(node.nodeType===3){
+   var v=node.nodeValue, n=v.replace(re1,"$1").replace(re2,"$1 ").replace(re3," ");
+   if(n!==v) node.nodeValue=n;
+  } else if(node.nodeType===1 && !/^(SCRIPT|STYLE|VIDEO|IFRAME)$/.test(node.tagName)){
+   for(var i=0;i<node.childNodes.length;i++) fix(node.childNodes[i]);
+  }
+ }
+ document.addEventListener("DOMContentLoaded",function(){
+  var z=document.querySelectorAll("main, .contact, .cartbar");
+  for(var i=0;i<z.length;i++) fix(z[i]);
+  var q=document.getElementById("q"); if(q){q.setAttribute("spellcheck","true");q.setAttribute("lang","fr");}
+ });
+})();
+</script>
 </body>
 </html>
