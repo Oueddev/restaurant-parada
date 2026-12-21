@@ -293,7 +293,7 @@ h1{font-size:clamp(2.15rem,9vw,3rem)}
   </div>
 </section>
 <section id="galerie"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">04 — La maison</span><h2 data-split>Neuf photos, aucune retouche.</h2></div><p data-reveal>La façade, la salle, la vitrine, le feu et les assiettes : Parada telle qu&#8217;elle est aux 1200 Logements.</p></div>
+  <div class="sec-head"><div><span class="eyebrow">04 — La maison</span><h2 data-split>Dix photos, aucune retouche.</h2></div><p data-reveal>La façade, la salle, la vitrine, le feu et les assiettes : Parada telle qu&#8217;elle est aux 1200 Logements.</p></div>
   <div class="gal stag" id="gal"></div><p class="note">Photos de l&#8217;établissement. Touchez pour agrandir.</p>
 </div></section>
 <section id="traiteur"><div class="wrap split2">
@@ -478,7 +478,7 @@ function upd(){var n=0,s=0,lines=[];Object.keys(cart).forEach(function(k){var l=
 list.addEventListener("click",function(e){var b=e.target.closest(".add");if(!b)return;var it=MENU[+b.dataset.i];var k=it.n;cart[k]=cart[k]||{n:it.n,p:it.p,q:0};cart[k].q++;upd();b.textContent="✓";setTimeout(function(){b.textContent="+";},700);});
 document.getElementById("cart-clear").onclick=function(){cart={};upd();};upd();
 /* galerie */
-var G=[["img/burger-parada.jpg","Burger Parada",false],["img/merguez.jpg","Merguez et chipolatas maison",true],["img/facade.jpg","La façade aux 1200 Logements",false],["img/salle.jpg","La salle du restaurant",false],["img/vitrine.jpg","La vitrine de la boucherie",true],["img/buffet.jpg","Buffet traiteur",false],["img/burger-frites.jpg","Burger et frites",false],["img/live.jpg","Groupe lors d\u2019un événement",false],["img/enseigne.jpg","L\u2019enseigne Parada",false]];
+var G=[["img/burger-parada.jpg","Burger Parada",false],["img/merguez.jpg","Merguez et chipolatas maison",true],["img/facade.jpg","La façade aux 1200 Logements",false],["img/salle.jpg","La salle du restaurant",false],["img/vitrine.jpg","La vitrine de la boucherie",true],["img/buffet.jpg","Buffet traiteur",false],["img/burger-frites.jpg","Burger et frites",false],["img/live.jpg","Groupe lors d\u2019un événement",false],["img/enseigne.jpg","L\u2019enseigne Parada",false],["img/poulet-pane.jpg","Poulet pané et frites maison",false]];
 var gal=document.getElementById("gal");
 G.forEach(function(g,i){var b=document.createElement("button");b.className=(i===1||i===4)?"tall":"";b.innerHTML='<img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy">';b.onclick=function(){document.getElementById("lb-img").src=g[0];document.getElementById("lb-img").alt=g[1];document.getElementById("lb").classList.add("on");};gal.appendChild(b);});
 document.getElementById("lb-close").onclick=function(){document.getElementById("lb").classList.remove("on");};
