@@ -277,7 +277,8 @@ header.hide{transform:translateY(-105%)}
 <div class="sec-head"><div><span class="eyebrow">07 — Horaires et accès</span><h2 data-split>On vous attend aux 1200 Logements.</h2></div></div>
 <div class="infos">
 <div class="panel" data-reveal><h3>La maison</h3><dl><dt>Adresse</dt><dd>1200 Logements, non loin de la 3TV<br>Ouagadougou, Burkina Faso</dd><dt>Repère</dt><dd>Enseigne orange « Charcuterie · Boucherie », avant la 3TV</dd><dt>Téléphone</dt><dd><a href="tel:+22677666868">+226 77 66 68 68</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/22677666868?text=Bonjour%20Parada." target="_blank" rel="noopener">Écrire au restaurant</a></dd></dl><div class="hours" id="hours"></div><p class="note" style="margin-top:8px">Horaires annoncés par le restaurant (9h – 23h) : à confirmer avec la maison.</p></div>
-<div class="panel" data-reveal><h3>Nous trouver</h3><p class="note" style="margin-top:.5em">En venant de l&#8217;aéroport, prenez la direction des 1200 Logements et cherchez l&#8217;enseigne orange juste avant la 3TV.</p><div class="map"><iframe title="Carte — Restaurant Parada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Restaurant%20Parada%2C%201200%20Logements%2C%20Ouagadougou&z=16&hl=fr&output=embed"></iframe></div><a class="btn btn-ghost" style="margin-top:12px" href="https://www.google.com/maps/dir/?api=1&destination=Restaurant+Parada+1200+Logements+Ouagadougou" target="_blank" rel="noopener">Ouvrir l&#8217;itinéraire</a></div>
+<div class="panel" data-reveal><h3>Nous trouver</h3><p class="note" style="margin-top:.5em">En venant de l&#8217;aéroport, prenez la direction des 1200 Logements et cherchez l&#8217;enseigne orange juste avant la 3TV.</p><div class="map"><iframe title="Carte du quartier des 1200 Logements à Ouagadougou" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-1.5032%2C12.3626%2C-1.4912%2C12.3707&amp;layer=mapnik&amp;marker=12.3666446%2C-1.4971966"></iframe></div>
+<p class="note" style="margin-top:8px">Le repère indique le quartier des 1200 Logements ; l&#8217;enseigne orange se trouve juste avant la 3TV. <a href="https://www.google.com/maps/dir/?api=1&destination=Restaurant+Parada+1200+Logements+Ouagadougou" target="_blank" rel="noopener">Itinéraire précis</a>.</p><a class="btn btn-ghost" style="margin-top:12px" href="https://www.google.com/maps/dir/?api=1&destination=Restaurant+Parada+1200+Logements+Ouagadougou" target="_blank" rel="noopener">Ouvrir l&#8217;itinéraire</a></div>
 </div></div></section>
 </main>
 <section class="contact" id="contact"><div class="wrap">
@@ -417,7 +418,7 @@ var MENU=[
 var CATS=[["tout","Tout"],["pizzas","Pizzas"],["grillades","Poulet et grillades"],["burgers","Burgers"],["sandwichs","Sandwichs"],["entrees","Entrées"],["salades","Salades"],["pates","Pâtes et riz"],["poissons","Poissons"],["dej","Petits déj"],["douceurs","Douceurs"],["accomp","Accompagnements"]];
 function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" FCFA";}
 var list=document.getElementById("list"),chips=document.getElementById("chips"),q=document.getElementById("q"),active="tout";
-var shown=18;
+var shown=9;
 function render(){
   if(!list) return;
   var term=(q&&q.value?q.value:"").toLowerCase().trim(),html="";
@@ -432,9 +433,9 @@ function render(){
   }
   list.innerHTML=html||'<p class="empty">Aucun plat ne correspond. Essayez « pizza », « poulet » ou « burger ».</p>';
   var mb=document.getElementById("more");
-  if(mb) mb.onclick=function(){shown+=24;render();};
+  if(mb) mb.onclick=function(){shown+=12;render();};
 }
-if(chips){CATS.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0?"true":"false");b.textContent=c[1];b.onclick=function(){active=c[0];shown=18;[].forEach.call(chips.children,function(x){x.setAttribute("aria-selected","false");});b.setAttribute("aria-selected","true");render();};chips.appendChild(b);});}
+if(chips){CATS.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0?"true":"false");b.textContent=c[1];b.onclick=function(){active=c[0];shown=9;[].forEach.call(chips.children,function(x){x.setAttribute("aria-selected","false");});b.setAttribute("aria-selected","true");render();};chips.appendChild(b);});}
 if(q) q.addEventListener("input",render);
 render();
 /* panier */
