@@ -2,206 +2,175 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Restaurant PARADA — Pizzas, poulet grillé &amp; charcuterie · 1200 Logements, Ouagadougou</title>
-<meta name="description" content="Restaurant PARADA à Ouagadougou, 1200 Logements près de la 3TV : pizzas, poulet grillé et braisé, burgers, charcuterie et boucherie maison, service traiteur. Ouvert 9h-23h. Commandes : +226 77 66 68 68.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Restaurant Parada — Pizzas, poulet grillé et charcuterie à Ouagadougou</title>
+<meta name="description" content="Restaurant Parada, 1200 Logements, Ouagadougou : pizzas, poulet grillé, grillades, burgers, charcuterie et boucherie maison, service traiteur. Carte, horaires et contacts. Commandes par WhatsApp au +226 77 66 68 68.">
 <meta name="theme-color" content="#FFF7EC">
-<meta property="og:title" content="Restaurant PARADA — Ouagadougou">
-<meta property="og:description" content="Pizzas, poulet grillé, burgers et charcuterie maison aux 1200 Logements. Commande directe sur WhatsApp.">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Restaurant Parada — Ouagadougou">
+<meta property="og:description" content="Pizzas, poulet grillé, burgers et charcuterie maison aux 1200 Logements. Carte et commande sur WhatsApp.">
 <meta property="og:image" content="img/burger-parada.jpg">
+<meta property="og:url" content="https://oueddev.github.io/restaurant-parada/">
+<link rel="preload" as="image" href="img/burger-parada.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Restaurant Parada","servesCuisine":["Pizza","Grillades","Charcuterie","Burgers"],"address":{"@type":"PostalAddress","streetAddress":"1200 Logements, non loin de la 3TV","addressLocality":"Ouagadougou","addressCountry":"BF"},"telephone":"+22677666868","url":"https://oueddev.github.io/restaurant-parada/","image":"https://oueddev.github.io/restaurant-parada/img/burger-parada.jpg"}</script>
 <style>
 *,*::before,*::after{box-sizing:border-box}
-:root{--paper:#FFF7EC;--paper2:#FCE9D6;--card:#FFFDFA;--ink:#2E1B0C;--ink2:#6F4C2E;--brick:#B03A22;--rust:#C9502A;--ember:#E1671F;--saffron:#F2A32B;--gold:#EFC15B;--sand:#F6DEC4;--clay:#EAD1B8;--line:rgba(46,27,12,.14);--shadow:0 30px 70px -40px rgba(96,48,16,.6);--r:28px}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:-25%;z-index:-2;background:radial-gradient(36% 30% at 16% 10%,rgba(242,163,43,.34),transparent 62%),radial-gradient(32% 28% at 84% 6%,rgba(225,103,31,.26),transparent 60%),radial-gradient(44% 38% at 72% 92%,rgba(176,58,34,.20),transparent 64%),radial-gradient(30% 26% at 6% 80%,rgba(239,193,91,.28),transparent 60%);filter:blur(8px);animation:drift 52s ease-in-out infinite alternate}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;background-image:radial-gradient(rgba(46,27,12,.055) 1px,transparent 1px);background-size:3px 3px}
-@keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(2.5%,-2%,0) scale(1.07)}100%{transform:translate3d(-2%,2.5%,0) scale(1.04)}}
-img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.wrap{width:min(1180px,92vw);margin-inline:auto}
-.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
-h1,h2,h3{line-height:1.02;letter-spacing:-.025em;margin:0;font-weight:800}
-h1{font-size:clamp(2.5rem,6.4vw,5.2rem)}
-h2{font-size:clamp(1.95rem,4.3vw,3.4rem)}
-h3{font-size:1.15rem;letter-spacing:-.01em}
+:root{--paper:#FFF7EC;--paper2:#FCE9D6;--card:#FFFDFA;--ink:#2E1B0C;--ink2:#6F4C2E;--brick:#B03A22;--rust:#C9502A;--ember:#E1671F;--saffron:#F2A32B;--gold:#EFC15B;--clay:#EAD1B8;--line:rgba(46,27,12,.14);--shadow:0 24px 60px -38px rgba(96,48,16,.45);--r:26px;--pad:clamp(60px,8vw,108px)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,sans-serif;font-size:clamp(16px,1.05vw,17px);line-height:1.62;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:-25%;z-index:-2;background:radial-gradient(36% 30% at 16% 10%,rgba(242,163,43,.32),transparent 62%),radial-gradient(32% 28% at 84% 6%,rgba(225,103,31,.24),transparent 60%),radial-gradient(44% 38% at 72% 92%,rgba(176,58,34,.18),transparent 64%),radial-gradient(30% 26% at 6% 80%,rgba(239,193,91,.26),transparent 60%);filter:blur(8px);animation:drift 52s ease-in-out infinite alternate}
+@supports (content-visibility:auto){section{content-visibility:auto;contain-intrinsic-size:800px}}
+@keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(2.5%,-2%,0) scale(1.06)}100%{transform:translate3d(-2%,2.5%,0) scale(1.03)}}
+img{max-width:100%;display:block;height:auto}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.06;letter-spacing:-.028em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5.6vw,4.6rem)}
+h2{font-size:clamp(1.85rem,3.9vw,3.1rem)}
+h3{font-size:1.12rem;letter-spacing:-.012em}
 p{margin:0 0 1em}
-.kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--brick)}
-.kicker::before{content:"";width:26px;height:1px;background:currentColor;opacity:.6}
-.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink2)}
-section{position:relative;padding:clamp(62px,8.5vw,116px) 0}
-/* progress + cursor */
-#prog{position:fixed;left:0;top:0;height:3px;width:0;z-index:80;background:linear-gradient(90deg,var(--gold),var(--ember),var(--brick));box-shadow:0 0 18px rgba(225,103,31,.6)}
-.cursor{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--brick);z-index:99;pointer-events:none;mix-blend-mode:multiply;transform:translate(-50%,-50%);transition:width .3s,height .3s,opacity .3s}
-.ring{position:fixed;left:0;top:0;width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(176,58,34,.5);z-index:98;pointer-events:none;transform:translate(-50%,-50%);transition:width .35s,height .35s,border-color .35s}
-.ring.big{width:74px;height:74px;border-color:rgba(225,103,31,.7)}
-@media(hover:none),(max-width:900px){.cursor,.ring{display:none}}
-/* header */
-header{position:fixed;inset:0 0 auto;z-index:60;padding:16px 0;transition:background .5s,box-shadow .5s,padding .5s,transform .5s}
-header.scrolled{background:rgba(255,247,236,.84);backdrop-filter:blur(20px) saturate(1.45);box-shadow:0 1px 0 var(--line);padding:8px 0}
+.kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brick)}
+.kicker::before{content:"";width:24px;height:1px;background:currentColor;opacity:.6}
+.eyebrow{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink2)}
+section{position:relative;padding:var(--pad) 0;scroll-margin-top:72px}
+section+section::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(46,27,12,.12),transparent)}
+#prog{position:fixed;left:0;top:0;height:3px;width:0;z-index:80;background:linear-gradient(90deg,var(--gold),var(--ember),var(--brick));transition:width .1s linear}
+.cursor,.ring{display:none}
+@media(hover:hover) and (min-width:901px){
+.cursor{display:block;position:fixed;width:9px;height:9px;border-radius:50%;background:var(--brick);z-index:99;pointer-events:none;transform:translate(-50%,-50%)}
+.ring{display:block;position:fixed;width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(176,58,34,.45);z-index:98;pointer-events:none;transform:translate(-50%,-50%);transition:width .3s,height .3s,border-color .3s}
+.ring.big{width:70px;height:70px;border-color:rgba(225,103,31,.65)}}
+header{position:fixed;inset:0 0 auto;z-index:60;padding:14px 0;transition:background .4s,box-shadow .4s,padding .4s,transform .4s}
+header.scrolled{background:rgba(255,247,236,.9);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 1px 0 var(--line);padding:8px 0}
 header.hide{transform:translateY(-105%)}
-.nav{display:flex;align-items:center;gap:26px;width:min(1180px,92vw);margin-inline:auto}
-.brand{display:flex;align-items:center;gap:12px;margin-right:auto}
-.brand .mark{width:46px;height:46px;border-radius:16px;background:linear-gradient(145deg,var(--saffron),var(--brick));display:grid;place-items:center;color:#fff;font-family:"Instrument Serif",serif;font-size:1.55rem;box-shadow:0 12px 26px -14px rgba(176,58,34,.95);transition:transform .5s}
-.brand:hover .mark{transform:rotate(-6deg) scale(1.05)}
-.brand b{font-size:1.06rem;letter-spacing:.18em;text-transform:uppercase}
-.brand small{display:block;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
-.menu-links{display:flex;gap:24px;font-size:.92rem;font-weight:600}
+.nav{display:flex;align-items:center;gap:24px;width:min(1160px,92vw);margin-inline:auto}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+.brand .mark{width:44px;height:44px;border-radius:15px;background:linear-gradient(145deg,var(--saffron),var(--brick));display:grid;place-items:center;color:#fff;font-family:"Instrument Serif",serif;font-size:1.5rem;box-shadow:0 10px 22px -14px rgba(176,58,34,.9)}
+.brand b{font-size:1rem;letter-spacing:.17em;text-transform:uppercase}
+.brand small{display:block;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.menu-links{display:flex;gap:22px;font-size:.9rem;font-weight:600}
 .menu-links a{position:relative;padding:6px 0}
-.menu-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:linear-gradient(90deg,var(--ember),var(--brick));transition:right .38s}
+.menu-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:linear-gradient(90deg,var(--ember),var(--brick));transition:right .35s}
 .menu-links a:hover::after{right:0}
-.btn{position:relative;display:inline-flex;align-items:center;gap:.55rem;padding:15px 24px;border-radius:999px;font-weight:700;font-size:.94rem;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s,background .4s,color .4s}
-.btn span{position:relative;z-index:1}
-.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.35),transparent 45%);opacity:0;transition:opacity .4s}
-.btn:hover::after{opacity:1}
-.btn:hover{transform:translateY(-3px)}
-.btn-primary{background:linear-gradient(135deg,var(--ember),var(--brick));color:#fff;box-shadow:0 18px 36px -20px rgba(176,58,34,.95)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:50px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:.93rem;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background .35s,color .35s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--ember),var(--brick));color:#fff;box-shadow:0 16px 32px -20px rgba(176,58,34,.95)}
 .btn-ghost{border:1.5px solid rgba(46,27,12,.22);color:var(--ink)}
 .btn-ghost:hover{border-color:var(--brick);color:var(--brick)}
-.btn-light{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.42);color:#fff;backdrop-filter:blur(8px)}
+.btn-light{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff}
 .burger{display:none;width:46px;height:46px;border-radius:14px;border:1.5px solid var(--line);align-items:center;justify-content:center}
-/* hero */
-.hero{padding:clamp(120px,15vw,176px) 0 clamp(50px,6vw,86px)}
-.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(28px,4vw,58px);align-items:center}
-.hero h1{margin:.26em 0 .34em}
-.hero h1 em{font-style:normal;color:var(--brick);position:relative;white-space:nowrap}
-.hero h1 em::after{content:"";position:absolute;left:1%;right:0;bottom:.04em;height:.17em;background:linear-gradient(90deg,rgba(242,163,43,.8),rgba(225,103,31,.35));border-radius:99px;z-index:-1;transform:scaleX(0);transform-origin:left;animation:swipe 1.4s .9s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes swipe{to{transform:scaleX(1)}}
-.lede{font-size:clamp(1.01rem,1.45vw,1.18rem);color:var(--ink2);max-width:36ch}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.86rem;color:var(--ink2)}
+.hero{padding:clamp(110px,14vw,164px) 0 clamp(44px,5vw,78px)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,3.6vw,52px);align-items:center}
+.hero h1{margin:.24em 0 .3em}
+.hero h1 em{font-style:normal;color:var(--brick);white-space:nowrap}
+.lede{font-size:clamp(1rem,1.35vw,1.15rem);color:var(--ink2);max-width:38ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 20px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.85rem;color:var(--ink2)}
 .facts span{display:inline-flex;align-items:center;gap:.45rem}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--ember);box-shadow:0 0 0 4px rgba(225,103,31,.16);animation:pulse 2.8s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(225,103,31,.16)}50%{box-shadow:0 0 0 9px rgba(225,103,31,.03)}}
-.collage{position:relative;aspect-ratio:5/5.5}
-.collage figure{position:absolute;margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:var(--clay);will-change:transform}
-.collage img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
-.collage figure:hover img{transform:scale(1.06)}
-.c1{inset:0 16% 36% 0;transform:rotate(-2.6deg)}
-.c2{width:54%;aspect-ratio:1;right:0;top:31%;transform:rotate(3deg)}
-.c3{width:46%;aspect-ratio:1.12;left:4%;bottom:0;transform:rotate(-1deg)}
-.stamp{position:absolute;right:1%;top:-7%;width:118px;height:118px;border-radius:50%;background:var(--paper);border:1.5px dashed rgba(176,58,34,.5);display:grid;place-items:center;text-align:center;font-size:.61rem;letter-spacing:.15em;text-transform:uppercase;color:var(--brick);font-weight:700;line-height:1.4;animation:spin 28s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-/* marquee */
-.band{background:linear-gradient(100deg,var(--brick),var(--rust) 45%,var(--ember) 78%,var(--saffron));color:#fff;padding:15px 0;overflow:hidden;transform:rotate(-.55deg);margin-top:-4px}
-.band-track{display:flex;gap:34px;white-space:nowrap;font-family:"Instrument Serif",serif;font-size:1.3rem;will-change:transform}
-.band span{display:inline-flex;align-items:center;gap:34px}
-.band span::after{content:"✦";opacity:.75;font-size:.9rem}
-/* reveals */
-[data-reveal]{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ember);box-shadow:0 0 0 4px rgba(225,103,31,.15)}
+.collage{position:relative;aspect-ratio:5/5.4;max-height:560px}
+.collage figure{position:absolute;margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:var(--clay)}
+.collage img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.collage figure:hover img{transform:scale(1.04)}
+.c1{inset:0 15% 34% 0;transform:rotate(-2deg)}
+.c2{width:52%;aspect-ratio:1;right:0;top:33%;transform:rotate(2.6deg)}
+.c3{width:44%;aspect-ratio:1.1;left:5%;bottom:0;transform:rotate(-1deg)}
+.stamp{position:absolute;right:0;top:-5%;width:104px;height:104px;border-radius:50%;background:var(--paper);border:1.5px dashed rgba(176,58,34,.45);display:grid;place-items:center;text-align:center;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brick);font-weight:700;line-height:1.4}
+.band{background:linear-gradient(100deg,var(--brick),var(--rust) 45%,var(--ember) 78%,var(--saffron));color:#fff;padding:14px 0;overflow:hidden;transform:rotate(-.5deg);margin-top:-4px}
+.band-track{display:flex;gap:30px;white-space:nowrap;font-family:"Instrument Serif",serif;font-size:1.24rem;will-change:transform}
+.band span{display:inline-flex;align-items:center;gap:30px}
+.band span::after{content:"\2726";opacity:.7;font-size:.85rem}
+[data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 [data-reveal].in{opacity:1;transform:none}
-[data-reveal="mask"]{clip-path:inset(0 0 100% 0);opacity:1;transform:none;transition:clip-path 1.3s cubic-bezier(.16,1,.3,1)}
+[data-reveal="mask"]{clip-path:inset(0 0 100% 0);opacity:1;transform:none;transition:clip-path 1.1s cubic-bezier(.16,1,.3,1)}
 [data-reveal="mask"].in{clip-path:inset(0 0 0 0)}
-[data-reveal="scale"]{opacity:1;transform:scale(.94);transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
-[data-reveal="scale"].in{transform:none}
-.split span{display:inline-block;overflow:hidden;vertical-align:top}
-.split span i{display:inline-block;font-style:inherit;transform:translateY(106%);transition:transform 1.05s cubic-bezier(.16,1,.3,1)}
+.split span{display:inline-block;overflow:hidden;vertical-align:bottom}
+.split span i{display:inline-block;font-style:inherit;transform:translateY(110%);transition:transform 1s cubic-bezier(.16,1,.3,1)}
 .split.in span i{transform:none}
-.stag>*{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.stag>*{opacity:0;transform:translateY(22px);transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
 .stag.in>*{opacity:1;transform:none}
-/* cards */
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,50px)}
-.sec-head p{max-width:46ch;color:var(--ink2);margin:.6em 0 0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 20px 44px -38px rgba(96,48,16,.55);transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s}
-.card::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .5s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(255,214,150,.55),transparent 62%)}
-.card:hover::before{opacity:1}
-.card .ph{aspect-ratio:4/3;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s}
-.card:hover .ph img{transform:scale(1.07)}
-.card .body{padding:18px 20px 22px;position:relative;z-index:3}
-.card .body p{color:var(--ink2);font-size:.9rem;margin:.5em 0 0}
-.price{font-weight:800;color:var(--brick);font-size:.95rem;white-space:nowrap}
-.card .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-/* counters */
-.counts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
-.counts b{display:block;font-family:"Instrument Serif",serif;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1;color:var(--brick)}
-.counts small{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
-/* carte */
-.carte{background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(252,233,214,.6));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:24px;position:sticky;top:74px;z-index:20;padding:10px 0;background:linear-gradient(180deg,rgba(255,247,236,.96),rgba(255,247,236,.7))}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;flex-wrap:wrap;margin-bottom:clamp(24px,3.6vw,46px)}
+.sec-head p{max-width:44ch;color:var(--ink2);margin:.55em 0 0;font-size:.97rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -36px rgba(96,48,16,.5);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--clay)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .body{padding:16px 18px 20px}
+.card .body p{color:var(--ink2);font-size:.88rem;margin:.45em 0 0}
+.price{font-weight:800;color:var(--brick);font-size:.92rem;white-space:nowrap}
+.card .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px;border-top:1px solid var(--line);padding-top:22px}
+.counts b{display:block;font-family:"Instrument Serif",serif;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1;color:var(--brick)}
+.counts small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.carte{background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(252,233,214,.55))}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px;position:sticky;top:64px;z-index:20;padding:10px 0;background:linear-gradient(180deg,rgba(255,247,236,.97),rgba(255,247,236,.75))}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .chips::-webkit-scrollbar{display:none}
-.chip{padding:10px 16px;border-radius:999px;border:1.5px solid rgba(46,27,12,.16);font-size:.85rem;font-weight:600;white-space:nowrap;background:rgba(255,255,255,.7);transition:.3s}
-.chip:hover{border-color:var(--ember);transform:translateY(-1px)}
+.chip{min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid rgba(46,27,12,.16);font-size:.85rem;font-weight:600;white-space:nowrap;background:rgba(255,255,255,.72);transition:.25s}
 .chip[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.search{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px}
-.search input{border:0;outline:0;font:inherit;font-size:.9rem;width:180px;background:transparent;color:var(--ink)}
-.carte-list{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
-.dish{display:grid;grid-template-columns:1fr auto;gap:14px;padding:15px 0;border-bottom:1px dashed rgba(46,27,12,.18);align-items:start;opacity:0;transform:translateY(12px);animation:dishIn .55s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes dishIn{to{opacity:1;transform:none}}
-.dish h4{margin:0;font-size:1rem;font-weight:700;letter-spacing:-.01em}
-.dish p{margin:.25em 0 0;font-size:.82rem;color:var(--ink2);line-height:1.45;max-width:42ch}
-.dish .pr{font-weight:700;color:var(--brick);font-size:.92rem;text-align:right}
-.dish .pr small{display:block;color:var(--ink2);font-weight:500;font-size:.72rem}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px}
+.search input{border:0;outline:0;font:inherit;font-size:.9rem;width:170px;background:transparent;color:var(--ink)}
+.carte-list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.dish{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-bottom:1px dashed rgba(46,27,12,.16);align-items:start}
+.dish h4{margin:0;font-size:.99rem;font-weight:700}
+.dish p{margin:.2em 0 0;font-size:.81rem;color:var(--ink2);line-height:1.45;max-width:41ch}
+.dish .pr{font-weight:700;color:var(--brick);font-size:.9rem;text-align:right;white-space:nowrap}
+.dish .pr small{display:block;color:var(--ink2);font-weight:500;font-size:.7rem}
 .dish-actions{display:flex;align-items:center;gap:6px}
-.add{width:32px;height:32px;border-radius:11px;border:1.5px solid var(--line);display:grid;place-items:center;transition:.25s;color:var(--brick);font-weight:700;font-size:1.1rem;line-height:1}
-.add:hover{background:var(--brick);color:#fff;border-color:var(--brick);transform:rotate(90deg)}
-.empty{padding:30px 0;color:var(--ink2)}
-/* videos */
-.spots{display:grid;grid-template-columns:1.25fr .75fr;gap:20px}
+.add{width:36px;height:36px;border-radius:11px;border:1.5px solid var(--line);display:grid;place-items:center;transition:.22s;color:var(--brick);font-weight:700;font-size:1.1rem}
+.add:hover{background:var(--brick);color:#fff;border-color:var(--brick)}
+.empty{padding:26px 0;color:var(--ink2)}
+.spots{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
 .spot{position:relative;border-radius:var(--r);overflow:hidden;background:#3a2313;box-shadow:var(--shadow);aspect-ratio:16/9}
-.spot.small{aspect-ratio:9/13}
+.spot.small{aspect-ratio:9/14}
 .spot video{width:100%;height:100%;object-fit:cover;display:block}
-.spot .cap{position:absolute;left:18px;bottom:16px;right:18px;color:#fff;font-size:.85rem;text-shadow:0 2px 14px rgba(0,0,0,.55)}
-.spot .cap b{display:block;font-family:"Instrument Serif",serif;font-size:1.3rem;font-weight:400}
-/* galerie */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:152px;gap:12px}
-.gal button{padding:0;border-radius:18px;overflow:hidden;position:relative;background:var(--clay)}
-.gal button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(46,27,12,.35));opacity:0;transition:opacity .5s}
-.gal button:hover::after{opacity:1}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
-.gal button:hover img{transform:scale(1.08)}
-.gal .tall{grid-row:span 2}.gal .wide{grid-column:span 2}
-.lb{position:fixed;inset:0;z-index:90;background:rgba(26,15,7,.95);display:none;place-items:center;padding:24px;backdrop-filter:blur(6px)}
+.spot .cap{position:absolute;left:16px;bottom:14px;right:16px;color:#fff;font-size:.82rem;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.spot .cap b{display:block;font-family:"Instrument Serif",serif;font-size:1.22rem;font-weight:400}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:145px;gap:10px}
+.gal button{padding:0;border-radius:16px;overflow:hidden;position:relative;background:var(--clay)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.gal button:hover img{transform:scale(1.06)}
+.gal .tall{grid-row:span 2}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(26,15,7,.95);display:none;place-items:center;padding:20px;backdrop-filter:blur(6px)}
 .lb.on{display:grid}
-.lb img{max-width:min(1100px,94vw);max-height:86vh;border-radius:16px;object-fit:contain;animation:zin .5s cubic-bezier(.16,1,.3,1)}
-@keyframes zin{from{transform:scale(.94);opacity:.4}}
-.lb button{position:absolute;top:16px;right:24px;color:#fff;font-size:2.2rem;line-height:1}
-/* split */
-.split2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
-.split2 .frame{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.split2 .frame img{aspect-ratio:4/3;object-fit:cover;width:100%;transform:scale(1.06);transition:transform 1.6s}
-.split2 .frame:hover img{transform:scale(1.12)}
-.features{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;font-size:.94rem;color:var(--ink2)}
+.lb img{max-width:min(1100px,94vw);max-height:84vh;border-radius:14px;object-fit:contain}
+.lb button{position:absolute;top:14px;right:20px;color:#fff;font-size:2rem;line-height:1}
+.split2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3.6vw,50px);align-items:center}
+.split2 .frame{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:var(--clay)}
+.split2 .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.features{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:9px;font-size:.93rem;color:var(--ink2)}
 .features li{display:flex;gap:10px;align-items:flex-start}
 .features svg{flex:0 0 20px;margin-top:3px;color:var(--ember)}
-/* avis */
-.review-band{background:linear-gradient(120deg,var(--brick),var(--rust) 55%,var(--ember));color:#fff;border-radius:var(--r);padding:clamp(26px,4vw,50px);display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,48px);align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.review-band::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,220,150,.35),transparent 65%);right:-120px;top:-160px;animation:drift 30s ease-in-out infinite alternate}
-.review-band .score{font-family:"Instrument Serif",serif;font-size:clamp(3.4rem,7vw,5rem);line-height:1}
-.review-band p{margin:0;opacity:.95;max-width:52ch}
-/* infos */
-.infos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px)}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 24px 54px -46px rgba(96,48,16,.6)}
-.panel dl{margin:16px 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:.92rem}
+.review-band{background:linear-gradient(120deg,var(--brick),var(--rust) 60%,var(--ember));color:#fff;border-radius:var(--r);padding:clamp(24px,3.6vw,46px);display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3.4vw,44px);align-items:center;box-shadow:var(--shadow)}
+.review-band .score{font-family:"Instrument Serif",serif;font-size:clamp(3.2rem,6.6vw,4.6rem);line-height:1}
+.review-band p{margin:0;font-size:.95rem;opacity:.96;max-width:54ch}
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3.6vw,44px)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,2.8vw,32px);box-shadow:0 20px 46px -46px rgba(96,48,16,.6)}
+.panel dl{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:9px 14px;font-size:.91rem}
 .panel dt{color:var(--ink2)}.panel dd{margin:0;font-weight:600}
-.map{margin-top:18px;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/11}
+.map{margin-top:16px;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/11;background:var(--paper2)}
 .map iframe{width:100%;height:100%;border:0;display:block}
-.hours{display:grid;gap:6px;margin-top:14px;font-size:.92rem}
-.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(46,27,12,.15);padding:6px 0}
+.hours{display:grid;gap:4px;margin-top:14px;font-size:.9rem}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(46,27,12,.14);padding:5px 0}
 .hours .now{color:var(--brick);font-weight:700}
-/* contact */
-.contact{background:linear-gradient(160deg,#3A2210,#2A170A);color:#FFF3E4;border-radius:34px 34px 0 0;padding:clamp(44px,7vw,92px) 0 34px;margin-top:40px;position:relative;overflow:hidden}
-.contact::before{content:"";position:absolute;inset:auto -10% -40% 40%;height:420px;background:radial-gradient(circle,rgba(225,103,31,.35),transparent 65%);animation:drift 38s ease-in-out infinite alternate}
-.contact h2{color:#fff;position:relative}
+.contact{background:linear-gradient(160deg,#3A2210,#2A170A);color:#FFF3E4;border-radius:30px 30px 0 0;padding:clamp(40px,6vw,84px) 0 30px;margin-top:24px}
+.contact h2{color:#fff}
 .contact .kicker{color:var(--gold)}
-.phones{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 22px;position:relative}
-.phone-card{border:1px solid rgba(255,243,228,.22);border-radius:20px;padding:18px 20px;transition:.35s}
-.phone-card:hover{background:rgba(255,243,228,.08);border-color:rgba(242,163,43,.6);transform:translateY(-2px)}
-.phone-card small{display:block;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;opacity:.62;margin-bottom:4px}
-.phone-card b{font-size:1.16rem;letter-spacing:.02em}
-.foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:38px;padding-top:20px;border-top:1px solid rgba(255,243,228,.16);font-size:.78rem;opacity:.72;position:relative}
-/* cart */
-.cartbar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,160%);z-index:70;display:flex;align-items:center;gap:16px;background:#2A170A;color:#FFF3E4;padding:12px 14px 12px 22px;border-radius:999px;box-shadow:0 26px 54px -18px rgba(42,23,10,.85);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 20px}
+.phone-card{border:1px solid rgba(255,243,228,.22);border-radius:18px;padding:16px 18px;transition:.3s}
+.phone-card:hover{background:rgba(255,243,228,.08);border-color:rgba(242,163,43,.55)}
+.phone-card small{display:block;font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;opacity:.62;margin-bottom:3px}
+.phone-card b{font-size:1.1rem}
+.foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,243,228,.16);font-size:.76rem;opacity:.75;line-height:1.5}
+.cartbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,180%);z-index:70;display:flex;align-items:center;gap:14px;background:#2A170A;color:#FFF3E4;padding:10px 12px 10px 20px;border-radius:999px;box-shadow:0 22px 44px -18px rgba(42,23,10,.85);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .cartbar.on{transform:translate(-50%,0)}
-.cartbar b{font-size:.95rem}
-.cartbar small{display:block;font-size:.72rem;opacity:.7}
-.cartbar .go{background:linear-gradient(135deg,var(--saffron),var(--ember));color:#2b1508;font-weight:800;padding:12px 18px;border-radius:999px}
-.cartbar .clr{opacity:.6;font-size:.8rem;text-decoration:underline}
-.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(242,163,43,.18);color:#8a3a12;border-radius:999px;padding:6px 14px;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.note{font-size:.76rem;color:var(--ink2);opacity:.85}
+.cartbar b{font-size:.93rem}.cartbar small{display:block;font-size:.7rem;opacity:.7}
+.cartbar .go{background:linear-gradient(135deg,var(--saffron),var(--ember));color:#2b1508;font-weight:800;padding:11px 16px;border-radius:999px}
+.cartbar .clr{opacity:.6;font-size:.78rem;text-decoration:underline}
+.note{font-size:.75rem;color:var(--ink2);opacity:.9;line-height:1.5}
 @media(max-width:980px){
 .hero-grid,.split2,.infos,.spots{grid-template-columns:1fr}
 .cards{grid-template-columns:1fr 1fr}
@@ -209,127 +178,116 @@ header.hide{transform:translateY(-105%)}
 .counts{grid-template-columns:1fr 1fr}
 .menu-links{display:none}
 .burger{display:flex}
-.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:132px}
+.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:128px}
 .review-band{grid-template-columns:1fr}
 .phones{grid-template-columns:1fr}
-.collage{aspect-ratio:4/4.5;margin-top:10px}
-.toolbar{top:66px}
+.collage{aspect-ratio:4/4.1;max-height:none;margin-top:6px}
+.toolbar{top:58px}
 }
 @media(max-width:620px){
 .cards{grid-template-columns:1fr}
 .search{width:100%;margin-left:0}.search input{width:100%}
-h1{font-size:clamp(2.15rem,9vw,3rem)}
-.cartbar{left:12px;right:12px;transform:translateY(160%);width:auto;justify-content:space-between}
+.hero{padding-top:104px}
+.hero-cta .btn{flex:1 1 auto}
+.cartbar{left:10px;right:10px;transform:translateY(180%);width:auto;justify-content:space-between}
 .cartbar.on{transform:translateY(0)}
-.stamp{width:92px;height:92px;font-size:.52rem}
+.stamp{width:84px;height:84px;font-size:.5rem}
+.gal .tall{grid-row:span 1}
+.contact{border-radius:24px 24px 0 0}
 }
 @media(prefers-reduced-motion:reduce){
 *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-[data-reveal],[data-reveal="mask"],[data-reveal="scale"]{opacity:1!important;transform:none!important;clip-path:none!important}
-.stag>*{opacity:1!important;transform:none!important}
-.split span i{transform:none!important}
+[data-reveal],[data-reveal="mask"]{opacity:1!important;transform:none!important;clip-path:none!important}
+.stag>*{opacity:1!important;transform:none!important}.split span i{transform:none!important}
 }
 </style>
 </head>
 <body>
-<div id="prog"></div>
-<div class="cursor" id="cur"></div><div class="ring" id="ring"></div>
-<header id="hdr">
-  <div class="nav">
-    <a class="brand" href="#top" aria-label="Parada, accueil"><span class="mark">P</span><span><b>Parada</b><small>Restaurant · Charcuterie · Boucherie</small></span></a>
-    <nav class="menu-links" aria-label="Navigation"><a href="#signatures">Incontournables</a><a href="#carte">La carte</a><a href="#traiteur">Traiteur</a><a href="#galerie">Galerie</a><a href="#infos">Accès</a></nav>
-    <a class="btn btn-primary" href="https://wa.me/22677666868?text=Bonjour%20Parada%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener"><span>Commander</span></a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button>
-  </div>
-</header>
+<div id="prog"></div><div class="cursor" id="cur"></div><div class="ring" id="ring"></div>
+<header id="hdr"><div class="nav">
+<a class="brand" href="#top" aria-label="Parada, accueil"><span class="mark">P</span><span><b>Parada</b><small>Restaurant · Charcuterie · Boucherie</small></span></a>
+<nav class="menu-links" aria-label="Navigation"><a href="#signatures">Incontournables</a><a href="#carte">La carte</a><a href="#traiteur">Traiteur</a><a href="#galerie">Galerie</a><a href="#infos">Accès</a></nav>
+<a class="btn btn-primary" href="https://wa.me/22677666868?text=Bonjour%20Parada%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener">Commander</a>
+<button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button>
+</div></header>
 <main id="top">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="kicker">1200 Logements · Ouagadougou</span>
-      <h1 data-split>Pizzas au feu, <em>poulet grillé</em> et charcuterie maison.</h1>
-      <p class="lede" data-reveal>À deux pas de la 3TV, Parada réunit le restaurant, la pizzeria, la charcuterie et la boucherie. Sur place, à emporter ou en livraison.</p>
-      <div class="hero-cta" data-reveal><a class="btn btn-primary" href="#carte"><span>Voir la carte &amp; les prix</span></a><a class="btn btn-ghost" href="tel:+22677666868"><span>Appeler le 77 66 68 68</span></a></div>
-      <div class="facts" data-reveal><span><i class="dot"></i>Ouvert 9h – 23h</span><span><i class="dot"></i>Sur place · à emporter · livraison</span><span><i class="dot"></i>Noté 5,0 sur Google</span></div>
-    </div>
-    <div class="collage" id="collage">
-      <figure class="c1" data-depth="0.06"><img src="img/burger-parada.jpg" alt="Burger Parada, pain sésame, steak et frites" width="980" height="980" fetchpriority="high"></figure>
-      <figure class="c2" data-depth="0.12"><img src="img/merguez.jpg" alt="Merguez et chipolatas de la charcuterie Parada" width="1600" height="1600" loading="lazy"></figure>
-      <figure class="c3" data-depth="0.09"><img src="img/facade.jpg" alt="Façade du restaurant Parada aux 1200 Logements" width="1020" height="1020" loading="lazy"></figure>
-      <div class="stamp"><span>Ouvert<br>9h — 23h<br>7j/7</span></div>
-    </div>
-  </div>
-</section>
-<div class="band" aria-hidden="true"><div class="band-track" id="band"><span>Pizzas</span><span>Poulet grillé &amp; braisé</span><span>Burgers maison</span><span>Charcuterie du jour</span><span>Boucherie sur place</span><span>Service traiteur</span><span>Pizzas</span><span>Poulet grillé &amp; braisé</span><span>Burgers maison</span><span>Charcuterie du jour</span><span>Boucherie sur place</span><span>Service traiteur</span></div></div>
-<section id="signatures">
-  <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">01 — Les incontournables</span><h2 data-split>Ce qui fait revenir les habitués.</h2></div><p data-reveal>Quatre métiers sous un même toit : la cuisine, la pizzeria, la charcuterie et la boucherie. Tout est préparé sur place.</p></div>
-    <div class="cards stag">
-      <article class="card"><div class="ph"><img src="img/burger-parada.jpg" alt="Burger du Parada avec frites" loading="lazy"></div><div class="body"><div class="row"><h3>Le burger Parada</h3><span class="price">2 000 F</span></div><p>Pain sésame, steak de bœuf, fromage fondu, salade, tomate, oignons. Servi avec frites maison.</p></div></article>
-      <article class="card"><div class="ph"><img src="img/merguez.jpg" alt="Merguez et chipolatas maison" loading="lazy"></div><div class="body"><div class="row"><h3>Charcuterie maison</h3><span class="price">3 500 F</span></div><p>Merguez, chipolatas, saucisse de Toulouse préparées sur place et grillées à la commande.</p></div></article>
-      <article class="card"><div class="ph"><img src="img/vitrine.jpg" alt="Vitrine de la boucherie Parada" loading="lazy"></div><div class="body"><div class="row"><h3>La boucherie</h3><span class="price">au poids</span></div><p>Gigot d&#8217;agneau, épaule, faux-filet, côtes : la découpe du jour, à emporter.</p></div></article>
-      <article class="card"><div class="ph"><img src="img/burger-frites.jpg" alt="Burger et frites servis chez Parada" loading="lazy"></div><div class="body"><div class="row"><h3>Menu burger &amp; frites</h3><span class="price">2 300 F</span></div><p>Le plat complet : hamburger garni, frites croustillantes, sauce au choix.</p></div></article>
-      <article class="card"><div class="ph"><img src="img/buffet.jpg" alt="Buffet du service traiteur Parada" loading="lazy"></div><div class="body"><div class="row"><h3>Traiteur &amp; réceptions</h3><span class="price">sur devis</span></div><p>Mariages, baptêmes, séminaires : buffets, plats chauds et service en salle.</p></div></article>
-      <article class="card"><div class="ph"><img src="img/salle.jpg" alt="Salle du restaurant Parada" loading="lazy"></div><div class="body"><div class="row"><h3>La salle</h3><span class="price">sur réservation</span></div><p>Repas de famille, anniversaires, groupes : la salle se réserve pour vos événements.</p></div></article>
-    </div>
-    <div class="counts" id="counts" data-reveal><div><b data-count="80">0</b><small>plats à la carte</small></div><div><b data-count="14">0</b><small>pizzas</small></div><div><b data-count="4">0</b><small>métiers</small></div><div><b data-count="14">0</b><small>heures par jour</small></div></div>
-  </div>
-</section>
-<section id="carte" class="carte">
-  <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">02 — La carte</span><h2 data-split>Les prix sont affichés. À vous de choisir.</h2></div><p data-reveal>Ajoutez vos plats : votre commande se compose et part directement sur le WhatsApp du restaurant.</p></div>
-    <div class="toolbar"><div class="chips" id="chips" role="tablist" aria-label="Catégories"></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Chercher un plat…" aria-label="Chercher un plat"></label></div>
-    <div class="carte-list" id="list"></div>
-    <p class="note">Prix nets, taxes et service compris, tels que communiqués par la maison. Carte susceptible d&#8217;évoluer selon le marché.</p>
-  </div>
-</section>
-<section id="spots">
-  <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">03 — En mouvement</span><h2 data-split>Parada en deux spots.</h2></div><p data-reveal>Deux petits films montés avec les photos de la maison : la braise d&#8217;un côté, la table de l&#8217;autre.</p></div>
-    <div class="spots">
-      <div class="spot" data-reveal><video src="video/spot-braise.mp4" poster="img/merguez.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Spot Parada : grillades et charcuterie"></video><div class="cap"><b>La braise</b>Merguez, brochettes, poulet grillé, dès la sortie du feu.</div></div>
-      <div class="spot small" data-reveal><video src="video/spot-table.mp4" poster="img/burger-parada.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Spot Parada : burgers et salle"></video><div class="cap"><b>La table</b>Burgers, frites maison, salle climatisée.</div></div>
-    </div>
-  </div>
-</section>
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="kicker">1200 Logements · Ouagadougou</span>
+<h1 data-split>Pizzas, <em>poulet grillé</em> et charcuterie maison.</h1>
+<p class="lede" data-reveal>À deux pas de la 3TV, Parada réunit le restaurant, la pizzeria, la charcuterie et la boucherie. Sur place, à emporter ou en livraison.</p>
+<div class="hero-cta" data-reveal><a class="btn btn-primary" href="#carte">Voir la carte et les prix</a><a class="btn btn-ghost" href="tel:+22677666868">Appeler le 77 66 68 68</a></div>
+<div class="facts" data-reveal><span><i class="dot"></i>Sur place · à emporter · livraison</span><span><i class="dot"></i>Carte et prix de la maison</span><span><i class="dot"></i>Ouvert 9h – 23h</span></div>
+</div>
+<div class="collage" id="collage">
+<figure class="c1"><img src="img/burger-parada.jpg" alt="Burger Parada, pain sésame, steak et frites" width="980" height="980" fetchpriority="high" decoding="async"></figure>
+<figure class="c2"><img src="img/merguez.jpg" alt="Merguez et chipolatas de la charcuterie Parada" width="1200" height="1200" loading="lazy" decoding="async"></figure>
+<figure class="c3"><img src="img/facade.jpg" alt="Façade du restaurant Parada aux 1200 Logements" width="1020" height="1020" loading="lazy" decoding="async"></figure>
+<div class="stamp"><span>Fait<br>maison<br>depuis<br>toujours</span></div>
+</div></div></section>
+<div class="band" aria-hidden="true"><div class="band-track" id="band"><span>Pizzas</span><span>Poulet grillé</span><span>Burgers maison</span><span>Charcuterie du jour</span><span>Boucherie sur place</span><span>Service traiteur</span><span>Pizzas</span><span>Poulet grillé</span><span>Burgers maison</span><span>Charcuterie du jour</span><span>Boucherie sur place</span><span>Service traiteur</span></div></div>
+<section id="signatures"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">01 — Les incontournables</span><h2 data-split>Ce qui fait revenir les habitués.</h2></div><p data-reveal>Quatre métiers sous un même toit : la cuisine, la pizzeria, la charcuterie et la boucherie. Tout est préparé sur place.</p></div>
+<div class="cards stag">
+<article class="card"><div class="ph"><img src="img/burger-parada.jpg" alt="Burger du Parada avec frites" loading="lazy" decoding="async" width="980" height="735"></div><div class="body"><div class="row"><h3>Le burger Parada</h3><span class="price">2 000 FCFA</span></div><p>Pain sésame, steak de bœuf, fromage fondu, salade, tomate, oignons.</p></div></article>
+<article class="card"><div class="ph"><img src="img/merguez.jpg" alt="Merguez et chipolatas maison" loading="lazy" decoding="async" width="1200" height="900"></div><div class="body"><div class="row"><h3>Charcuterie maison</h3><span class="price">3 500 FCFA</span></div><p>Merguez, chipolatas, saucisse de Toulouse préparées sur place.</p></div></article>
+<article class="card"><div class="ph"><img src="img/vitrine.jpg" alt="Vitrine de la boucherie Parada" loading="lazy" decoding="async" width="1200" height="900"></div><div class="body"><div class="row"><h3>La boucherie</h3><span class="price">au poids</span></div><p>Gigot d&#8217;agneau, épaule, faux-filet, côtes : la découpe du jour.</p></div></article>
+<article class="card"><div class="ph"><img src="img/burger-frites.jpg" alt="Burger et frites servis chez Parada" loading="lazy" decoding="async" width="986" height="740"></div><div class="body"><div class="row"><h3>Menu burger et frites</h3><span class="price">2 300 FCFA</span></div><p>Le plat complet : hamburger garni, frites croustillantes, sauce au choix.</p></div></article>
+<article class="card"><div class="ph"><img src="img/buffet.jpg" alt="Buffet du service traiteur Parada" loading="lazy" decoding="async" width="1200" height="900"></div><div class="body"><div class="row"><h3>Traiteur et réceptions</h3><span class="price">sur devis</span></div><p>Mariages, baptêmes, séminaires : buffets, plats chauds et service en salle.</p></div></article>
+<article class="card"><div class="ph"><img src="img/salle.jpg" alt="Salle du restaurant Parada" loading="lazy" decoding="async" width="1200" height="900"></div><div class="body"><div class="row"><h3>La salle</h3><span class="price">sur réservation</span></div><p>Repas de famille, anniversaires, groupes : la salle se réserve pour vos événements.</p></div></article>
+</div>
+<div class="counts" id="counts"><div><b data-final="121">121</b><small>plats à la carte</small></div><div><b data-final="14">14</b><small>pizzas</small></div><div><b data-final="4">4</b><small>métiers</small></div><div><b data-final="10">10</b><small>photos de la maison</small></div></div>
+</div></section>
+<section id="carte" class="carte"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">02 — La carte</span><h2 data-split>Toute la carte, avec les prix.</h2></div><p data-reveal>Filtrez par catégorie ou cherchez un plat. Ajoutez vos plats : la commande se prépare et part sur le WhatsApp du restaurant.</p></div>
+<div class="toolbar"><div class="chips" id="chips" role="tablist" aria-label="Catégories de la carte"></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Chercher un plat…" aria-label="Chercher un plat" spellcheck="true" lang="fr"></label></div>
+<div class="carte-list" id="list"></div>
+<p class="note">Prix en francs CFA, repris de la carte publiée par le restaurant. Ils restent à confirmer avec la maison : cette maquette n&#8217;invente aucun tarif.</p>
+</div></section>
+<section id="spots"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">03 — En mouvement</span><h2 data-split>Parada en deux spots.</h2></div><p data-reveal>Deux petits films montés avec les photos de la maison : la braise d&#8217;un côté, la table de l&#8217;autre.</p></div>
+<div class="spots">
+<div class="spot" data-reveal><video src="video/spot-braise.mp4" poster="img/merguez.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Spot Parada : grillades et charcuterie"></video><div class="cap"><b>La braise</b>Merguez, brochettes, poulet grillé.</div></div>
+<div class="spot small" data-reveal><video src="video/spot-table.mp4" poster="img/burger-parada.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Spot Parada : burgers et salle"></video><div class="cap"><b>La table</b>Burgers, frites maison, salle climatisée.</div></div>
+</div></div></section>
 <section id="galerie"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">04 — La maison</span><h2 data-split>Dix photos, aucune retouche.</h2></div><p data-reveal>La façade, la salle, la vitrine, le feu et les assiettes : Parada telle qu&#8217;elle est aux 1200 Logements.</p></div>
-  <div class="gal stag" id="gal"></div><p class="note">Photos de l&#8217;établissement. Touchez pour agrandir.</p>
+<div class="sec-head"><div><span class="eyebrow">04 — La maison</span><h2 data-split>Dix photos, aucune retouche.</h2></div><p data-reveal>La façade, la salle, la vitrine, le feu et les assiettes : Parada telle qu&#8217;elle est aux 1200 Logements.</p></div>
+<div class="gal stag" id="gal"></div><p class="note">Cliquez sur une photo pour l&#8217;agrandir.</p>
 </div></section>
 <section id="traiteur"><div class="wrap split2">
-  <div class="frame" data-reveal="mask"><img src="img/buffet.jpg" alt="Buffet dressé par l&#8217;équipe Parada" loading="lazy"></div>
-  <div><span class="eyebrow">05 — Traiteur &amp; événements</span><h2 data-split>Vos invités, notre cuisine.</h2>
-    <p data-reveal style="margin-top:1em;color:var(--ink2)">Parada prépare et sert vos réceptions à Ouagadougou : mariages, baptêmes, séminaires, portes ouvertes. La maison peut aussi mettre ses espaces à disposition.</p>
-    <ul class="features stag"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Buffets chauds et froids, plats locaux et européens</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Brochettes, poulets braisés, plateaux familiaux</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Service en salle et personnel sur place</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Réponse et devis sous 24 h</li></ul>
-    <div class="hero-cta"><a class="btn btn-primary" href="https://wa.me/22677666868?text=Bonjour%20Parada%2C%20je%20souhaite%20un%20devis%20traiteur." target="_blank" rel="noopener"><span>Demander un devis</span></a><a class="btn btn-ghost" href="tel:+22661776868"><span>Direction : 61 77 68 68</span></a></div>
-  </div></div></section>
+<div class="frame" data-reveal="mask"><img src="img/buffet.jpg" alt="Buffet dressé par l&#8217;équipe Parada" loading="lazy" decoding="async" width="1200" height="900"></div>
+<div><span class="eyebrow">05 — Traiteur et événements</span><h2 data-split>Vos invités, notre cuisine.</h2>
+<p data-reveal style="margin-top:1em;color:var(--ink2)">Parada prépare et sert vos réceptions à Ouagadougou : mariages, baptêmes, séminaires, portes ouvertes. La maison peut aussi mettre ses espaces à disposition.</p>
+<ul class="features stag"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Buffets chauds et froids, plats locaux et européens</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Brochettes, poulets braisés, plateaux familiaux</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Service en salle et personnel sur place</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>Réponse et devis sous 24 h</li></ul>
+<div class="hero-cta"><a class="btn btn-primary" href="https://wa.me/22677666868?text=Bonjour%20Parada%2C%20je%20souhaite%20un%20devis%20traiteur." target="_blank" rel="noopener">Demander un devis</a><a class="btn btn-ghost" href="tel:+22661776868">Direction : 61 77 68 68</a></div>
+</div></div></section>
 <section id="charcuterie"><div class="wrap split2">
-  <div><span class="eyebrow">06 — Charcuterie &amp; boucherie</span><h2 data-split>Le comptoir du matin au soir.</h2>
-    <p data-reveal style="margin-top:1em;color:var(--ink2)">Merguez, chipolatas, saucisse de Toulouse, gigot d&#8217;agneau, épaule, faux-filet : la maison prépare sa charcuterie et découpe sa viande sur place. On repart avec, ou on la fait griller sur place.</p>
-    <div class="facts" data-reveal style="margin-top:18px"><span><i class="dot"></i>Découpe du jour</span><span><i class="dot"></i>Commandes pour les fêtes</span><span><i class="dot"></i>Livraison possible</span></div></div>
-  <div class="frame" data-reveal="mask"><img src="img/vitrine.jpg" alt="Vitrine de charcuterie et boucherie Parada" loading="lazy"></div>
+<div><span class="eyebrow">06 — Charcuterie et boucherie</span><h2 data-split>Le comptoir du matin au soir.</h2>
+<p data-reveal style="margin-top:1em;color:var(--ink2)">Merguez, chipolatas, saucisse de Toulouse, gigot d&#8217;agneau, épaule, faux-filet : la maison prépare sa charcuterie et découpe sa viande sur place. On repart avec, ou on la fait griller sur place.</p>
+<div class="facts" data-reveal style="margin-top:16px"><span><i class="dot"></i>Découpe du jour</span><span><i class="dot"></i>Commandes pour les fêtes</span><span><i class="dot"></i>Livraison possible</span></div></div>
+<div class="frame" data-reveal="mask"><img src="img/vitrine.jpg" alt="Vitrine de charcuterie et boucherie Parada" loading="lazy" decoding="async" width="1200" height="900"></div>
 </div></section>
 <section id="avis"><div class="wrap"><div class="review-band" data-reveal>
-  <div><div class="score" data-count="5" data-decimals="1">0</div><div class="eyebrow" style="color:#ffe3c4">Avis Google</div></div>
-  <div><h3 style="color:#fff;font-size:clamp(1.2rem,2vw,1.6rem);margin-bottom:.5em">On vient pour la pizza, on revient pour le poulet.</h3><p>Parada est noté 5,0 sur Google. Les clients parlent de la générosité des portions, du poulet grillé et de l&#8217;accueil. Votre avis aide la maison : laissez-le après votre passage.</p><div class="hero-cta" style="margin-bottom:0"><a class="btn btn-light" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0xe2ebf2e1e7212c5:0x9dbfd4632c1cc30a" target="_blank" rel="noopener"><span>Voir la fiche Google</span></a></div></div>
+<div><div class="score">5,0</div><div class="eyebrow" style="color:#ffe3c4">note Google</div></div>
+<div><h3 style="color:#fff;font-size:clamp(1.15rem,1.9vw,1.5rem);margin-bottom:.5em">La note de la fiche Google, rien de plus.</h3><p>Le 21 décembre 2026, la fiche Google de l&#8217;établissement affichait 5,0 sur 5, à partir de 3 avis. Cette maquette ne reproduit aucun témoignage et n&#8217;ajoute aucun avis.</p><div class="hero-cta" style="margin:16px 0 0"><a class="btn btn-light" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0xe2ebf2e1e7212c5:0x9dbfd4632c1cc30a" target="_blank" rel="noopener">Voir la fiche Google</a></div></div>
 </div></div></section>
 <section id="infos"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">07 — Horaires &amp; accès</span><h2 data-split>On vous attend aux 1200 Logements.</h2></div></div>
-  <div class="infos">
-    <div class="panel" data-reveal><h3>La maison</h3><dl><dt>Adresse</dt><dd>1200 Logements, non loin de la 3TV<br>Ouagadougou, Burkina Faso</dd><dt>Repère</dt><dd>Enseigne orange « Charcuterie · Boucherie », avant la 3TV</dd><dt>Téléphone</dt><dd><a href="tel:+22677666868">+226 77 66 68 68</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/22677666868" target="_blank" rel="noopener">Écrire au restaurant</a></dd></dl><div class="hours" id="hours"></div></div>
-    <div class="panel" data-reveal><h3>Nous trouver</h3><p class="note" style="margin-top:.6em">En venant de l&#8217;aéroport, prenez la direction des 1200 Logements et cherchez l&#8217;enseigne orange juste avant la 3TV.</p><div class="map"><iframe title="Carte — Restaurant Parada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Restaurant%20Parada%2C%201200%20Logements%2C%20Ouagadougou&z=16&output=embed"></iframe></div><a class="btn btn-ghost" style="margin-top:14px" href="https://www.google.com/maps/dir/?api=1&destination=Restaurant+Parada+1200+Logements+Ouagadougou" target="_blank" rel="noopener"><span>Ouvrir l&#8217;itinéraire</span></a></div>
-  </div></div></section>
+<div class="sec-head"><div><span class="eyebrow">07 — Horaires et accès</span><h2 data-split>On vous attend aux 1200 Logements.</h2></div></div>
+<div class="infos">
+<div class="panel" data-reveal><h3>La maison</h3><dl><dt>Adresse</dt><dd>1200 Logements, non loin de la 3TV<br>Ouagadougou, Burkina Faso</dd><dt>Repère</dt><dd>Enseigne orange « Charcuterie · Boucherie », avant la 3TV</dd><dt>Téléphone</dt><dd><a href="tel:+22677666868">+226 77 66 68 68</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/22677666868?text=Bonjour%20Parada." target="_blank" rel="noopener">Écrire au restaurant</a></dd></dl><div class="hours" id="hours"></div><p class="note" style="margin-top:8px">Horaires annoncés par le restaurant (9h – 23h) : à confirmer avec la maison.</p></div>
+<div class="panel" data-reveal><h3>Nous trouver</h3><p class="note" style="margin-top:.5em">En venant de l&#8217;aéroport, prenez la direction des 1200 Logements et cherchez l&#8217;enseigne orange juste avant la 3TV.</p><div class="map"><iframe title="Carte — Restaurant Parada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Restaurant%20Parada%2C%201200%20Logements%2C%20Ouagadougou&z=16&hl=fr&output=embed"></iframe></div><a class="btn btn-ghost" style="margin-top:12px" href="https://www.google.com/maps/dir/?api=1&destination=Restaurant+Parada+1200+Logements+Ouagadougou" target="_blank" rel="noopener">Ouvrir l&#8217;itinéraire</a></div>
+</div></div></section>
 </main>
 <section class="contact" id="contact"><div class="wrap">
-  <span class="kicker">08 — Contact</span><h2 data-split>Une table, une commande, un événement ?</h2>
-  <div class="phones"><div class="phone-card"><small>Accueil &amp; commandes</small><b><a href="tel:+22677666868">+226 77 66 68 68</a></b></div><div class="phone-card"><small>Direction &amp; traiteur</small><b><a href="tel:+22661776868">+226 61 77 68 68</a></b></div></div>
-  <div class="hero-cta" style="margin-top:0"><a class="btn btn-primary" href="https://wa.me/22677666868?text=Bonjour%20Parada%2C%20je%20souhaite%20r%C3%A9server%20une%20table." target="_blank" rel="noopener"><span>Réserver sur WhatsApp</span></a><a class="btn btn-ghost" style="border-color:rgba(255,243,228,.35);color:#fff" href="mailto:paradaofficiel@gmail.com"><span>paradaofficiel@gmail.com</span></a></div>
-  <div class="foot"><span>© 2026 Restaurant Parada — 1200 Logements, Ouagadougou</span><span>Maquette de démonstration réalisée par Massoud Ouédraogo · photos et prix communiqués par la maison.</span></div>
+<span class="kicker">08 — Contact</span><h2 data-split>Une table, une commande, un événement ?</h2>
+<div class="phones"><div class="phone-card"><small>Accueil et commandes</small><b><a href="tel:+22677666868">+226 77 66 68 68</a></b></div><div class="phone-card"><small>Direction et traiteur</small><b><a href="tel:+22661776868">+226 61 77 68 68</a></b></div></div>
+<div class="hero-cta" style="margin-top:0"><a class="btn btn-primary" href="https://wa.me/22677666868?text=Bonjour%20Parada%2C%20je%20souhaite%20r%C3%A9server%20une%20table." target="_blank" rel="noopener">Réserver sur WhatsApp</a><a class="btn btn-ghost" style="border-color:rgba(255,243,228,.35);color:#fff" href="mailto:paradaofficiel@gmail.com">paradaofficiel@gmail.com</a></div>
+<div class="foot"><span>Maquette non officielle réalisée par Massoud Ouédraogo, développeur à Ouagadougou.</span><span>Photos : site parada-group.com et fiche Google de l&#8217;établissement. Prix et horaires : informations publiées par la maison, à confirmer.</span></div>
 </div></section>
-<div class="cartbar" id="cartbar" aria-live="polite"><div><b id="cart-total">0 F</b><small id="cart-count">0 plat</small></div><button class="clr" id="cart-clear">Vider</button><a class="go" id="cart-go" href="#" target="_blank" rel="noopener">Commander</a></div>
+<div class="cartbar" id="cartbar" aria-live="polite"><div><b id="cart-total">0 FCFA</b><small id="cart-count">0 plat</small></div><button class="clr" id="cart-clear">Vider</button><a class="go" id="cart-go" href="https://wa.me/22677666868?text=Bonjour%20Parada." target="_blank" rel="noopener">Commander</a></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><button id="lb-close" aria-label="Fermer">&times;</button><img id="lb-img" alt=""></div>
 <script>
 (function(){
+"use strict";
 var MENU=[
 {c:"pizzas",n:"Pizza reine",p:5000,g:9000,d:"Mozzarella, olives, sauce tomate, jambon, champignons de Paris"},
 {c:"pizzas",n:"Pizza marguérita",p:5500,g:9500,d:"Sauce tomate, jambon, tomate, persil, mozzarella, olives"},
@@ -452,90 +410,132 @@ var MENU=[
 {c:"accomp",n:"Légumes sautés",p:1500,d:"Légumes de saison"},
 {c:"accomp",n:"Attiéké",p:500,d:"Semoule de manioc"},
 {c:"accomp",n:"Riz blanc",p:1000,d:"Riz parfumé"}
-];
-var CATS=[["tout","Tout"],["pizzas","Pizzas"],["grillades","Poulet & grillades"],["burgers","Burgers"],["sandwichs","Sandwichs"],["entrees","Entrées"],["salades","Salades"],["pates","Pâtes & riz"],["poissons","Poissons"],["dej","Petits déj"],["douceurs","Douceurs"],["accomp","Accompagnements"]];
-var money=function(v){return v.toLocaleString("fr-FR").replace(/\u202f/g," ")+" F";};
+];;
+var CATS=[["tout","Tout"],["pizzas","Pizzas"],["grillades","Poulet et grillades"],["burgers","Burgers"],["sandwichs","Sandwichs"],["entrees","Entrées"],["salades","Salades"],["pates","Pâtes et riz"],["poissons","Poissons"],["dej","Petits déj"],["douceurs","Douceurs"],["accomp","Accompagnements"]];
+function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" FCFA";}
 var list=document.getElementById("list"),chips=document.getElementById("chips"),q=document.getElementById("q"),active="tout";
 function render(){
-  var term=(q.value||"").toLowerCase().trim(),html="";
+  if(!list) return;
+  var term=(q&&q.value?q.value:"").toLowerCase().trim(),html="";
   var items=MENU.filter(function(it){return (active==="tout"||it.c===active)&&(!term||(it.n+" "+it.d).toLowerCase().indexOf(term)>-1);});
-  items.forEach(function(it,i){
+  items.forEach(function(it){
     var idx=MENU.indexOf(it);
-    html+='<article class="dish" style="animation-delay:'+Math.min(i*22,420)+'ms"><div><h4>'+it.n+'</h4><p>'+it.d+'</p></div><div class="dish-actions"><div class="pr">'+money(it.p)+(it.g?'<small>grande '+money(it.g)+'</small>':'')+'</div><button class="add" data-i="'+idx+'" aria-label="Ajouter '+it.n+'">+</button></div></article>';
+    html+='<article class="dish"><div><h4>'+it.n+'</h4><p>'+it.d+'</p></div><div class="dish-actions"><div class="pr">'+fmt(it.p)+(it.g?'<small>grande '+fmt(it.g)+'</small>':'')+'</div><button class="add" data-i="'+idx+'" aria-label="Ajouter '+it.n+' au panier">+</button></div></article>';
   });
   list.innerHTML=html||'<p class="empty">Aucun plat ne correspond. Essayez « pizza », « poulet » ou « burger ».</p>';
 }
-CATS.forEach(function(c,i){var b=document.createElement("button");b.className="chip";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0?"true":"false");b.textContent=c[1];b.onclick=function(){active=c[0];[].forEach.call(chips.children,function(x){x.setAttribute("aria-selected","false");});b.setAttribute("aria-selected","true");render();};chips.appendChild(b);});
-q.addEventListener("input",render);
+if(chips){CATS.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0?"true":"false");b.textContent=c[1];b.onclick=function(){active=c[0];[].forEach.call(chips.children,function(x){x.setAttribute("aria-selected","false");});b.setAttribute("aria-selected","true");render();};chips.appendChild(b);});}
+if(q) q.addEventListener("input",render);
+render();
 /* panier */
-var cart={};
-var bar=document.getElementById("cartbar"),tot=document.getElementById("cart-total"),cnt=document.getElementById("cart-count"),go=document.getElementById("cart-go");
-function upd(){var n=0,s=0,lines=[];Object.keys(cart).forEach(function(k){var l=cart[k];n+=l.q;s+=l.q*l.p;lines.push("- "+l.q+" x "+l.n+" = "+money(l.q*l.p));});
- tot.textContent=money(s);cnt.textContent=n+(n>1?" plats":" plat");
- bar.classList.toggle("on",n>0);
- go.href="https://wa.me/22677666868?text="+encodeURIComponent("Bonjour Parada, je souhaite commander :\n"+lines.join("\n")+"\n\nTotal : "+money(s)+"\n\n(Nom et heure de retrait a preciser)");
+var cart={},bar=document.getElementById("cartbar"),tot=document.getElementById("cart-total"),cnt=document.getElementById("cart-count"),go=document.getElementById("cart-go");
+function upd(){
+  var n=0,s=0,lines=[];
+  Object.keys(cart).forEach(function(k){var l=cart[k];n+=l.q;s+=l.q*l.p;lines.push("- "+l.q+" x "+l.n+" = "+fmt(l.q*l.p));});
+  if(!tot||!cnt||!bar) return;
+  tot.textContent=fmt(s);
+  cnt.textContent=n+(n>1?" plats":" plat");
+  bar.classList.toggle("on",n>0);
+  if(go) go.href="https://wa.me/22677666868?text="+encodeURIComponent("Bonjour Parada, je souhaite commander :\n"+lines.join("\n")+"\n\nTotal : "+fmt(s)+"\n\nNom et heure de retrait a preciser.");
 }
-list.addEventListener("click",function(e){var b=e.target.closest(".add");if(!b)return;var it=MENU[+b.dataset.i];var k=it.n;cart[k]=cart[k]||{n:it.n,p:it.p,q:0};cart[k].q++;upd();b.textContent="✓";setTimeout(function(){b.textContent="+";},700);});
-document.getElementById("cart-clear").onclick=function(){cart={};upd();};upd();
+if(list) list.addEventListener("click",function(e){var b=e.target.closest?e.target.closest(".add"):null;if(!b)return;var it=MENU[+b.getAttribute("data-i")];if(!it)return;var k=it.n;cart[k]=cart[k]||{n:it.n,p:it.p,q:0};cart[k].q++;upd();b.textContent="OK";setTimeout(function(){b.textContent="+";},650);});
+var clr=document.getElementById("cart-clear");if(clr) clr.onclick=function(){cart={};upd();};upd();
 /* galerie */
-var G=[["img/burger-parada.jpg","Burger Parada",false],["img/merguez.jpg","Merguez et chipolatas maison",true],["img/facade.jpg","La façade aux 1200 Logements",false],["img/salle.jpg","La salle du restaurant",false],["img/vitrine.jpg","La vitrine de la boucherie",true],["img/buffet.jpg","Buffet traiteur",false],["img/burger-frites.jpg","Burger et frites",false],["img/live.jpg","Groupe lors d\u2019un événement",false],["img/enseigne.jpg","L\u2019enseigne Parada",false],["img/poulet-pane.jpg","Poulet pané et frites maison",false]];
+var G=[["img/burger-parada.jpg","Burger Parada"],["img/merguez.jpg","Merguez et chipolatas maison"],["img/facade.jpg","La façade aux 1200 Logements"],["img/salle.jpg","La salle du restaurant"],["img/vitrine.jpg","La vitrine de la boucherie"],["img/buffet.jpg","Buffet traiteur"],["img/burger-frites.jpg","Burger et frites"],["img/poulet-pane.jpg","Poulet pané et frites"],["img/live.jpg","Groupe lors d’un événement"],["img/enseigne.jpg","L’enseigne Parada"]];
 var gal=document.getElementById("gal");
-G.forEach(function(g,i){var b=document.createElement("button");b.className=(i===1||i===4)?"tall":"";b.innerHTML='<img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy">';b.onclick=function(){document.getElementById("lb-img").src=g[0];document.getElementById("lb-img").alt=g[1];document.getElementById("lb").classList.add("on");};gal.appendChild(b);});
-document.getElementById("lb-close").onclick=function(){document.getElementById("lb").classList.remove("on");};
-document.getElementById("lb").onclick=function(e){if(e.target.id==="lb")this.classList.remove("on");};
+if(gal){G.forEach(function(g){var b=document.createElement("button");b.type="button";b.innerHTML='<img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy" decoding="async">';b.onclick=function(){var im=document.getElementById("lb-img");im.src=g[0];im.alt=g[1];document.getElementById("lb").classList.add("on");};gal.appendChild(b);});}
+var lb=document.getElementById("lb");
+if(lb){document.getElementById("lb-close").onclick=function(){lb.classList.remove("on");};lb.onclick=function(e){if(e.target===lb)lb.classList.remove("on");};}
 /* horaires */
-var h=document.getElementById("hours"),days=["Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi"],now=new Date();
-days.forEach(function(d,i){var row=document.createElement("div");var idx=(i+1)%7;if(idx===(now.getDay()+6)%7+1||d===days[now.getDay()]){row.className="now";}
- row.innerHTML="<span>"+d+"</span><span>9h00 – 23h00</span>";h.appendChild(row);});
+var hrs=document.getElementById("hours");
+if(hrs){var days=["Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi"],today=new Date().getDay();
+ days.forEach(function(d,i){var row=document.createElement("div");if(i===today)row.className="now";row.innerHTML="<span>"+d+(i===today?" (aujourd\u2019hui)":"")+"</span><span>9h00 – 23h00</span>";hrs.appendChild(row);});}
 /* reveals */
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.14,rootMargin:"0px 0px -8% 0px"});
-document.querySelectorAll("[data-reveal],.stag,.split").forEach(function(el){io.observe(el);});
-/* split titres */
-document.querySelectorAll("[data-split]").forEach(function(el){var w=el.innerHTML.split(/(\s+)/);el.innerHTML=w.map(function(p){if(/^\s+$/.test(p)||!p)return p;return '<span><i>'+p+'</i></span>';}).join("");el.classList.add("split");});
-document.querySelectorAll(".split").forEach(function(el){var spans=el.querySelectorAll("span i");for(var i=0;i<spans.length;i++){spans[i].style.transitionDelay=(i*38)+"ms";}io.observe(el);});
+var els=[].slice.call(document.querySelectorAll("[data-reveal],.stag"));
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+ els.forEach(function(el){io.observe(el);});
+} else {els.forEach(function(el){el.classList.add("in");});}
+/* titres en mots */
+function splitWords(el){
+ var nodes=[],walk=function(n){for(var i=0;i<n.childNodes.length;i++){var c=n.childNodes[i];if(c.nodeType===3)nodes.push(c);else if(c.nodeType===1)walk(c);}};
+ walk(el);
+ nodes.forEach(function(txt){
+  var parts=txt.nodeValue.split(/(\s+)/),frag=document.createDocumentFragment();
+  parts.forEach(function(p){
+   if(!p)return;
+   if(/^\s+$/.test(p)){frag.appendChild(document.createTextNode(p));return;}
+   var s=document.createElement("span"),i=document.createElement("i");i.textContent=p;s.appendChild(i);frag.appendChild(s);
+  });
+  txt.parentNode.replaceChild(frag,txt);
+ });
+ el.classList.add("split");
+ var its=el.querySelectorAll("span i");
+ for(var k=0;k<its.length;k++) its[k].style.transitionDelay=(k*32)+"ms";
+}
+var splits=[].slice.call(document.querySelectorAll("[data-split]"));
+splits.forEach(splitWords);
+if("IntersectionObserver" in window){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io2.unobserve(e.target);}});},{threshold:.2});splits.forEach(function(el){io2.observe(el);});}else{splits.forEach(function(el){el.classList.add("in");});}
 /* compteurs */
 var counted=false;
-function runCount(){if(counted)return;counted=true;document.querySelectorAll("[data-count]").forEach(function(el){var t=+el.dataset.count,dec=+(el.dataset.decimals||0),st=performance.now();function step(now){var k=Math.min((now-st)/1400,1),v=t*(1-Math.pow(1-k,3));el.textContent=dec?v.toFixed(1).replace(".",","):Math.round(v);if(k<1)requestAnimationFrame(step);}requestAnimationFrame(step);});}
-var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){runCount();cio.disconnect();}});},{threshold:.3});cio.observe(document.getElementById("counts"));
-/* header + progress + parallaxe */
+function runCount(){
+ if(counted)return;counted=true;
+ var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ [].forEach.call(document.querySelectorAll("[data-final]"),function(el){
+  var target=parseInt(el.getAttribute("data-final"),10)||0;
+  if(reduce){el.textContent=target;return;}
+  var t0=null;
+  function step(now){if(t0===null)t0=now;var k=Math.min((now-t0)/900,1);el.textContent=Math.round(target*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step);else el.textContent=target;}
+  requestAnimationFrame(step);
+  setTimeout(function(){el.textContent=target;},1600);
+ });
+}
+var countsEl=document.getElementById("counts");
+if(countsEl){if("IntersectionObserver" in window){var io3=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){runCount();io3.disconnect();}});},{threshold:.2});io3.observe(countsEl);}else{runCount();}setTimeout(runCount,2500);}
+/* entête, progression, parallaxe */
 var hdr=document.getElementById("hdr"),prog=document.getElementById("prog"),last=0;
-window.addEventListener("scroll",function(){var y=window.scrollY;hdr.classList.toggle("scrolled",y>40);hdr.classList.toggle("hide",y>last&&y>420);last=y;var d=document.documentElement;prog.style.width=(y/(d.scrollHeight-innerHeight)*100)+"%";},{passive:true});
-var figs=document.querySelectorAll("[data-depth]");
-window.addEventListener("scroll",function(){var y=window.scrollY;if(y<1200)figs.forEach(function(f){var dp=+f.dataset.depth;f.style.transform=f.style.transform.replace(/translateY\([^)]*\)/,"")+" translateY("+(y*dp*-1).toFixed(1)+"px)";});},{passive:true});
-/* marquee liée au scroll */
-var band=document.getElementById("band"),pos=0,vel=0,prev=window.scrollY;
-window.addEventListener("scroll",function(){vel+=(window.scrollY-prev)*.35;prev=window.scrollY;},{passive:true});
-(function loop(){pos-=(.7+Math.min(Math.abs(vel),26)*.9);vel*=.92;if(pos<-band.scrollWidth/2)pos+=band.scrollWidth/2;band.style.transform="translateX("+pos+"px)";requestAnimationFrame(loop);})();
-/* cartes 3D */
-document.querySelectorAll(".card").forEach(function(c){c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty("--mx",(x*100)+"%");c.style.setProperty("--my",(y*100)+"%");c.style.transform="perspective(900px) rotateX("+((.5-y)*5).toFixed(2)+"deg) rotateY("+((x-.5)*6).toFixed(2)+"deg) translateY(-4px)";});c.addEventListener("mouseleave",function(){c.style.transform="";});});
-/* curseur */
-var cur=document.getElementById("cur"),ring=document.getElementById("ring"),rx=0,ry=0,cx=0,cy=0,mx=0,my=0;
-document.addEventListener("mousemove",function(e){mx=e.clientX;my=e.clientY;cur.style.left=mx+"px";cur.style.top=my+"px";});
-(function ringLoop(){cx+=(mx-cx)*.14;cy+=(my-cy)*.14;ring.style.left=cx+"px";ring.style.top=cy+"px";requestAnimationFrame(ringLoop);})();
-document.querySelectorAll("a,button,.card").forEach(function(el){el.addEventListener("mouseenter",function(){ring.classList.add("big");});el.addEventListener("mouseleave",function(){ring.classList.remove("big");});});
-/* boutons magnétiques */
-document.querySelectorAll(".btn").forEach(function(b){b.addEventListener("mousemove",function(e){var r=b.getBoundingClientRect();b.style.transform="translate("+((e.clientX-r.left-r.width/2)*.06).toFixed(1)+"px,"+((e.clientY-r.top-r.height/2)*.14-3).toFixed(1)+"px)";});b.addEventListener("mouseleave",function(){b.style.transform="";});});
+function onScroll(){var y=window.pageYOffset||document.documentElement.scrollTop;if(hdr){hdr.classList.toggle("scrolled",y>36);hdr.classList.toggle("hide",y>last&&y>420);}last=y;if(prog){var d=document.documentElement;var max=d.scrollHeight-window.innerHeight;prog.style.width=(max>0?(y/max*100):0)+"%";}}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+var figs=[].slice.call(document.querySelectorAll(".collage figure"));
+window.addEventListener("scroll",function(){var y=window.pageYOffset;if(y<900){figs.forEach(function(f,i){f.style.transform="translate3d(0,"+(y*(0.04+i*0.03)).toFixed(1)+"px,0) rotate("+(i===1?2.6:-2)+"deg)";});}},{passive:true});
+/* bandeau */
+var band=document.getElementById("band");
+if(band&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ var pos=0,vel=0,prev=window.pageYOffset;
+ window.addEventListener("scroll",function(){var y=window.pageYOffset;vel+=(y-prev)*.25;prev=y;},{passive:true});
+ (function loop(){pos-=(.55+Math.min(Math.abs(vel),22)*.8);vel*=.93;if(band.scrollWidth&&pos<-band.scrollWidth/2)pos+=band.scrollWidth/2;band.style.transform="translateX("+pos+"px)";requestAnimationFrame(loop);})();
+}
+/* survol cartes (souris seulement) */
+if(window.matchMedia("(hover:hover)").matches){
+ [].forEach.call(document.querySelectorAll(".card"),function(c){c.addEventListener("mouseenter",function(){c.style.transform="translateY(-4px)";});c.addEventListener("mouseleave",function(){c.style.transform="";});});
+ var cur=document.getElementById("cur"),ring=document.getElementById("ring"),mx=-100,my=-100,cx=-100,cy=-100;
+ if(cur&&ring){document.addEventListener("mousemove",function(e){mx=e.clientX;my=e.clientY;cur.style.left=mx+"px";cur.style.top=my+"px";});(function rl(){cx+=(mx-cx)*.15;cy+=(my-cy)*.15;ring.style.left=cx+"px";ring.style.top=cy+"px";requestAnimationFrame(rl);})();
+  [].forEach.call(document.querySelectorAll("a,button,.card"),function(el){el.addEventListener("mouseenter",function(){ring.classList.add("big");});el.addEventListener("mouseleave",function(){ring.classList.remove("big");});});}
+}
 /* menu mobile */
-var bg=document.getElementById("burger");bg&&bg.addEventListener("click",function(){var open=document.body.classList.toggle("nav-open");bg.setAttribute("aria-expanded",open?"true":"false");});
+var burger=document.getElementById("burger"),panel=null;
+if(burger){
+ burger.addEventListener("click",function(){
+  if(!panel){panel=document.createElement("div");panel.style.cssText="position:fixed;inset:68px 0 auto;z-index:59;background:rgba(255,247,236,.98);backdrop-filter:blur(18px);box-shadow:0 18px 40px -30px rgba(0,0,0,.4);padding:10px 6vw 18px;display:none";
+   panel.innerHTML='<a href="#signatures" style="display:block;padding:14px 0;border-bottom:1px solid rgba(46,27,12,.1);font-weight:600">Incontournables</a><a href="#carte" style="display:block;padding:14px 0;border-bottom:1px solid rgba(46,27,12,.1);font-weight:600">La carte</a><a href="#spots" style="display:block;padding:14px 0;border-bottom:1px solid rgba(46,27,12,.1);font-weight:600">Spots</a><a href="#traiteur" style="display:block;padding:14px 0;border-bottom:1px solid rgba(46,27,12,.1);font-weight:600">Traiteur</a><a href="#galerie" style="display:block;padding:14px 0;border-bottom:1px solid rgba(46,27,12,.1);font-weight:600">Galerie</a><a href="#infos" style="display:block;padding:14px 0;font-weight:600">Horaires et accès</a>';
+   document.body.appendChild(panel);
+   panel.addEventListener("click",function(e){if(e.target.tagName==="A"){panel.style.display="none";burger.setAttribute("aria-expanded","false");}});
+  }
+  var open=panel.style.display==="block";panel.style.display=open?"none":"block";burger.setAttribute("aria-expanded",open?"false":"true");
+ });
+}
 })();
 </script>
 <script>
-/* Correcteur automatique des erreurs d ecriture visibles */
 (function(){
- var re1=/[ \u00a0]+([,.;:!?])/g, re2=/([,;:])(?=[^\s\d])/g, re3=/ {2,}/g;
- function fix(node){
-  if(node.nodeType===3){
-   var v=node.nodeValue, n=v.replace(re1,"$1").replace(re2,"$1 ").replace(re3," ");
-   if(n!==v) node.nodeValue=n;
-  } else if(node.nodeType===1 && !/^(SCRIPT|STYLE|VIDEO|IFRAME)$/.test(node.tagName)){
-   for(var i=0;i<node.childNodes.length;i++) fix(node.childNodes[i]);
-  }
- }
- document.addEventListener("DOMContentLoaded",function(){
-  var z=document.querySelectorAll("main, .contact, .cartbar");
-  for(var i=0;i<z.length;i++) fix(z[i]);
-  var q=document.getElementById("q"); if(q){q.setAttribute("spellcheck","true");q.setAttribute("lang","fr");}
- });
+var r1=/[ \u00a0]+([,.;:!?])/g,r2=/([,;:])(?=[^\s\d])/g,r3=/ {2,}/g;
+function fix(n){
+ if(n.nodeType===3){var v=n.nodeValue,x=v.replace(r1,"$1").replace(r2,"$1 ").replace(r3," ");if(x!==v)n.nodeValue=x;return;}
+ if(n.nodeType===1&&!/^(SCRIPT|STYLE|VIDEO|IFRAME|TEXTAREA|INPUT)$/.test(n.tagName)){for(var i=0;i<n.childNodes.length;i++)fix(n.childNodes[i]);}
+}
+function go(){var z=document.querySelectorAll("main, .contact, .cartbar");for(var i=0;i<z.length;i++)fix(z[i]);
+ var q=document.getElementById("q");if(q){q.setAttribute("spellcheck","true");q.setAttribute("lang","fr");}}
+if(document.readyState!=="loading")go();else document.addEventListener("DOMContentLoaded",go);
 })();
 </script>
 </body>
